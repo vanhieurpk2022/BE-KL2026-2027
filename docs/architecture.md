@@ -21,5 +21,5 @@
 | **Product Service** | MongoDB | Quản lý sản phẩm (nhận sự kiện từ Kafka) |
 | **Payment Service** | - | Xử lý thanh toán (nhận sự kiện từ Kafka) |
 | **Chatbot Service** | MongoDB, Redis | Trợ lý chatbot / hỗ trợ tương tác người dùng |
-| **Search Service** | Elasticsearch, AI Search (Vector Database) | Tìm kiếm toàn văn và tìm kiếm AI (text - image) |
+| **Search Service** | Elasticsearch, AI Search (Vector Database) | Tìm kiếm toàn văn và tìm kiếm AI (text - image) — xem [Tài liệu API SigLIP 2](./siglip-search-api.md) |
 
