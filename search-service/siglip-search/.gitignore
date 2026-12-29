@@ -1,0 +1,16 @@
+# Heavy model weights & FAISS vector database artifacts
+model/*.pt
+model/*.pth
+model/*.safetensors
+model/*.bin
+
+faiss_db/*.index
+faiss_db/*.npy
+faiss_db/*.csv
+faiss_db/*.json
+!faiss_db/config.json
+
+# HuggingFace cache
+.cache/
+huggingface/
+

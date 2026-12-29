@@ -1,0 +1,23 @@
+services:
+  siglip-search:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: siglip-search-service
+    ports:
+      - "${PORT:-8088}:8088"
+    env_file:
+      - .env.example
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8088
+      - DEVICE=${DEVICE:-cpu}
+    volumes:
+      - ./model:/app/model:ro
+      - ./faiss_db:/app/faiss_db
+      - hf_cache:/app/.cache/huggingface
+    restart: unless-stopped
+
+volumes:
+  hf_cache:
+

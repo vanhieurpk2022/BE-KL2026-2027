@@ -1,0 +1,8 @@
+{
+  "embedding_dim": 1152,
+  "total_items": 4851,
+  "metric": "inner_product (cosine_similarity)",
+  "base_model": "google/siglip2-so400m-patch14-224",
+  "checkpoint_path": "model/best_seed43.pt",
+  "index_type": "IndexFlatIP"
+}
